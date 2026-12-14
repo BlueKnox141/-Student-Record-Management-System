@@ -1,0 +1,32 @@
+Java 17.0.21.1+2 | Windows 11
+PASS T01 | First launch opens the password setup with the directory gated
+PASS T02 | Setup rejects mismatched passwords
+PASS T03 | Setup rejects a short password
+PASS T04 | Setup saves a salted password hash and returns to sign in
+PASS T05 | Wrong password is rejected
+PASS T06 | Wrong username is rejected
+PASS T07 | Correct credentials open the empty directory
+PASS T08 | An incomplete record is rejected
+PASS T09 | Malformed roll number is rejected
+PASS T10 | Malformed student name is rejected
+PASS T11 | Invalid academic year is rejected
+PASS T12 | Malformed email address is rejected
+PASS T13 | Malformed phone number is rejected
+PASS T14 | Gender selection is required
+PASS T15 | Add three valid records and show the exact success feedback
+PASS T16 | JTable headers, column order, seven values, scrolling and selection match the output format
+PASS T17 | Duplicate roll number is rejected across spaces and letter case
+PASS T18 | Search by roll number finds a partial case-insensitive match
+PASS T19 | Search by name finds the intended student
+PASS T20 | Search by course returns both matching students and supports editing a result
+PASS T21 | No-match and blank-search output, then Show all
+PASS T22 | Update a selected record and show changed roll, year and email
+PASS T23 | Duplicate roll update is rejected without changing either row
+PASS T24 | Canceling the delete dialog leaves the selected row intact
+PASS T25 | Confirming delete removes the row and sign-out reopens login
+PASS T26 | Restart preserves administrator login, add, update and deletion
+T27 expected diagnostic follows for the isolated database failure.
+SQLiteException - [SQLITE_ERROR] SQL error or missing database (no such table: students)
+PASS T27 | Database write failure keeps the form and shows a recoverable error
+
+Result: 27/27 cases passed.

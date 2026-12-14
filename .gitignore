@@ -1,0 +1,7 @@
+/build/
+/.runtime/
+/.student-records/
+*.db
+*.db-shm
+*.db-wal
+*.class
